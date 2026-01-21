@@ -1,0 +1,32 @@
+# Node modules
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Maven
+backend/target/
+backend/.mvn/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build artifacts
+*.class
+*.jar
+!backend/.mvn/wrapper/maven-wrapper.jar
